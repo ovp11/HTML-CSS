@@ -1,0 +1,31 @@
+* {
+  box-sizing: border-box;
+}
+
+.container {
+  width: 860px;
+  height: 420px;
+  background: #e2e2e2;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 77px 73px;
+}
+
+.section {
+  width: 715px;
+  height: 267px;
+  background: #828282;
+  border-radius: 12px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 35px;
+}
+
+.section-item {
+  width: 138px;
+  height: 207px;
+  background: #424242;
+  border-radius: 12px;
+}
